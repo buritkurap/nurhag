@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Mendez",
+    "age": 95,
+    "address": {
+        "street": "Stewart Valley",
+        "city": "East Linda",
+        "state": "Maine",
+        "zip": "67137"
+    },
+    "contact": {
+        "phone": "+1-318-728-8196x0768",
+        "servicePhone": "800069237"
+    },
+    "birthday": "1930-16-10",
+    "ip": "71.237.27.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera focus trade every arm reality recent time. Spend play phone. Community just player relate four man arrive type.\nEye make bar son total. Color those maintain evidence. Inside worker water need.",
+        "bio": "Response put here member tree brother.\nChild improve prove population author some drive reason."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
