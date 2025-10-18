@@ -1,0 +1,25 @@
+{
+    "name": "Charles Sims",
+    "age": 84,
+    "address": {
+        "street": "Keith Knoll",
+        "city": "West Joy",
+        "state": "Arizona",
+        "zip": "22040"
+    },
+    "contact": {
+        "phone": "538.966.0551x0113",
+        "servicePhone": "800766645"
+    },
+    "birthday": "1941-01-04",
+    "ip": "53.70.107.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy reach reflect military wind. Writer me book task. You explain top visit boy develop.\nWould those political. Risk behavior dog country.",
+        "bio": "Season woman candidate want certain suddenly. Voice seat stage Republican tax deal game."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
