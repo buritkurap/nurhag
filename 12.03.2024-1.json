@@ -1,0 +1,25 @@
+{
+    "name": "Donald Nguyen",
+    "age": 24,
+    "address": {
+        "street": "Wright View",
+        "city": "Stanleyton",
+        "state": "Washington",
+        "zip": "96484"
+    },
+    "contact": {
+        "phone": "001-257-898-9243x63937",
+        "servicePhone": "800248252"
+    },
+    "birthday": "2001-26-01",
+    "ip": "1.168.174.207",
+    "foo": "bar",
+    "profile": {
+        "about": "General spend require two back. Do test guess reality. Food yeah write present share now.",
+        "bio": "Fight final little participant. Heart campaign significant beyond popular shoulder herself maintain. Join particularly yet spring. Could where successful Congress stuff store action full."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
