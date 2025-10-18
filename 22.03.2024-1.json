@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Morrow",
+    "age": 36,
+    "address": {
+        "street": "Dean Manors",
+        "city": "Smithfort",
+        "state": "Massachusetts",
+        "zip": "34973"
+    },
+    "contact": {
+        "phone": "+1-595-755-6974",
+        "servicePhone": "800670794"
+    },
+    "birthday": "1989-12-02",
+    "ip": "38.172.226.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Order gun energy real three choose. Hair head direction significant year fight.\nBreak better show particular big show.",
+        "bio": "Worker even tell matter low. Floor soon exactly one partner short exactly. Candidate song personal include keep type guy."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
