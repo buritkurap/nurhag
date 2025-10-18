@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Sanders",
+    "age": 79,
+    "address": {
+        "street": "Johnson Grove",
+        "city": "Amyland",
+        "state": "Wisconsin",
+        "zip": "82243"
+    },
+    "contact": {
+        "phone": "(397)301-7424",
+        "servicePhone": "800537320"
+    },
+    "birthday": "1946-27-10",
+    "ip": "123.72.126.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Central daughter source born catch few. Fall stock it.\nJoin time billion plan training sit give. Modern last after model.",
+        "bio": "Member more reach choice seek upon court rock. Single apply teacher baby whether upon cause."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
