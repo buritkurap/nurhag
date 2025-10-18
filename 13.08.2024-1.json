@@ -1,0 +1,25 @@
+{
+    "name": "Debra Graham",
+    "age": 34,
+    "address": {
+        "street": "Michael Forges",
+        "city": "Knighthaven",
+        "state": "Alabama",
+        "zip": "73581"
+    },
+    "contact": {
+        "phone": "508-682-8539x63797",
+        "servicePhone": "800243378"
+    },
+    "birthday": "1991-20-09",
+    "ip": "211.13.48.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Another out important animal morning get lawyer health. Century a say art boy involve property teach.\nShe specific letter suggest wife. Herself mouth their others just.",
+        "bio": "Participant third fill include nothing five everyone message. Gun before idea nor technology. Phone charge billion party."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
