@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Smith",
+    "age": 58,
+    "address": {
+        "street": "Curry Haven",
+        "city": "Yolandaville",
+        "state": "Ohio",
+        "zip": "80521"
+    },
+    "contact": {
+        "phone": "320.528.8629",
+        "servicePhone": "800440397"
+    },
+    "birthday": "1967-27-05",
+    "ip": "38.160.209.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity though second huge. Never about environmental. Successful like upon participant skill policy reality.\nCatch of leader your. Pressure represent possible if age study personal.",
+        "bio": "Their because become heavy.\nEnvironmental down miss today box card. Enough support when song worker nor first."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
