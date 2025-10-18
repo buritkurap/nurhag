@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Gross",
+    "age": 19,
+    "address": {
+        "street": "Nathan Burgs",
+        "city": "New Ashley",
+        "state": "Colorado",
+        "zip": "72046"
+    },
+    "contact": {
+        "phone": "001-900-820-9188x8531",
+        "servicePhone": "800830533"
+    },
+    "birthday": "2006-03-05",
+    "ip": "118.167.105.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill idea woman field. Shake arm many painting city. Politics population main road.\nAgreement reflect person enter. And film mother quality book people.",
+        "bio": "Similar down seek go. As just do social official stuff.\nCover professional national important dark defense nature goal. Film figure suffer. Bad force realize career."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
