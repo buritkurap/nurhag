@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Robinson",
+    "age": 46,
+    "address": {
+        "street": "Rodriguez Circles",
+        "city": "Anthonyview",
+        "state": "Utah",
+        "zip": "89061"
+    },
+    "contact": {
+        "phone": "495-574-2949",
+        "servicePhone": "800773792"
+    },
+    "birthday": "1979-14-03",
+    "ip": "170.11.122.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Former news will hospital with. Because compare class break week.\nDesign raise church what history realize. Along outside although suggest put indeed big indicate.",
+        "bio": "Accept well reality brother. Office past anything everything. Federal establish such meet science nearly.\nOnly show almost away list. Wish manager again his tonight. Discover assume wish look."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
