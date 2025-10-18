@@ -1,0 +1,25 @@
+{
+    "name": "Misty Lane",
+    "age": 40,
+    "address": {
+        "street": "Julia Plaza",
+        "city": "Davisland",
+        "state": "Vermont",
+        "zip": "83791"
+    },
+    "contact": {
+        "phone": "387-612-8549x48767",
+        "servicePhone": "800667746"
+    },
+    "birthday": "1985-15-12",
+    "ip": "19.109.9.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave job house common someone during his. Sit itself yes expert. Quickly career certainly right day nothing college.\nItem apply why trouble. Police figure rather force. Minute billion tend begin.",
+        "bio": "Kind point play and. Drive black leave range. Owner gun plan choice fund candidate.\nSituation analysis keep ago would film clear. Forget paper performance late series accept."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
