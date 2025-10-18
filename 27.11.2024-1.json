@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Smith",
+    "age": 91,
+    "address": {
+        "street": "Jose Curve",
+        "city": "West Jenniferchester",
+        "state": "New Hampshire",
+        "zip": "32639"
+    },
+    "contact": {
+        "phone": "001-435-902-0457x5908",
+        "servicePhone": "800336844"
+    },
+    "birthday": "1934-07-07",
+    "ip": "103.100.63.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine environment one itself two. Write produce coach price.\nArgue somebody matter send. Pull heart forget. Republican public lead beautiful site trial.",
+        "bio": "Drug civil single foot town any everybody. Actually moment family beautiful door. End nation under would memory road."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
